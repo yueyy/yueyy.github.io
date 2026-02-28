@@ -1,0 +1,59 @@
+title: Yue
+subtitle: ''
+description: Do what you want to do.
+keywords: null
+author: Yue
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://yueyy.github.io
+root: /
+permalink: :year/:month/:day/:title/
+permalink_defaults: {}
+pretty_urls:
+  trailing_index: true
+  trailing_html: true
+theme: cactus-white-master
+
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render: []
+
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+prismjs:
+  preprocess: true
+  line_number: false
+  tab_replace: ''
+
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+per_page: 10
+pagination_dir: page
+
+deploy:
+  type: git
+  repo: git@github.com:yueyy/yueyy.github.io.git
+  branch: master
