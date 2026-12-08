@@ -19,7 +19,7 @@ html
 body
   color: $color-text
   background-color: $color-background
-  font-size: $font-size
+  font-size: $font-size * $font-scale
   font-family: $font-family-body
   font-weight: 400
   line-height: $line-height
@@ -109,6 +109,7 @@ body
 @import "_partial/header"
 @import "_partial/post/actions_desktop"
 @import "_partial/post/actions_mobile"
+@import "_partial/post/toc"
 @import "_partial/index"
 @import "_partial/article"
 @import "_partial/archive"
@@ -121,10 +122,10 @@ body
 @import "_highlight/" + highlight
 pre
   font-family: $font-family-mono
-  font-size: 13px
+  font-size: 13px * $font-scale
   padding: 0px 15px
   padding-bottom: 0
-  line-height: 22px
+  line-height: 22px * $font-scale
   -webkit-border-radius: 4px
   border-radius: 4px
   border: 1px dotted #666

@@ -2,17 +2,26 @@
 <html<%= config.language ? " lang=" + config.language.substring(0, 2) : ""%>>
 <%- partial('_partial/head') %>
 <body>
+    <% const postToc = is_post() && toc(page.content, { max_depth: 3, list_number: false }); %>
     <% if (is_post()) { %>
       <%- partial('_partial/post/actions_desktop') %>
     <% } %>
-    <div class="content index width mx-auto px2 my4">
+    <div class="content index width mx-auto px2 my4<%= postToc ? ' post-with-toc' : '' %>">
         <% if (!is_post()) { %>
           <%- partial('_partial/header') %>
         <% } %>
-        <%- body %>
+        <% if (postToc) { %>
+          <nav id="post-toc" class="post-toc" aria-labelledby="post-toc-title" tabindex="-1">
+            <div id="post-toc-title">目录</div>
+            <%- postToc %>
+          </nav>
+          <div class="post-main"><%- body %></div>
+        <% } else { %>
+          <%- body %>
+        <% } %>
     </div>
     <% if (is_post()) { %>
-      <%- partial('_partial/post/actions_mobile') %>
+      <%- partial('_partial/post/actions_mobile', { hasPostToc: Boolean(postToc) }) %>
     <% } %>
     <%- partial('_partial/footer') %>
 </body>

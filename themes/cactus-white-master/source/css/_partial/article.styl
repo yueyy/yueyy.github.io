@@ -4,14 +4,14 @@ article
       margin-top: 0
       margin-bottom: 0
       text-transform: none
-      font-size: 1.5em
+      font-size: 2.16em
       line-height: 1.25
     .meta
       margin-top: 0
       margin-bottom: 1rem
     .meta *
       color: $color-light
-      font-size: 0.85rem
+      font-size: 0.85rem * $font-scale
     .author
       text-transform: uppercase
       letter-spacing: 0.01em
@@ -19,13 +19,15 @@ article
     .postdate
       display: inline
   .content
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif
+
     h2:before
       content: "#"
       color: $color-accent
       position: absolute
       left: -1rem
       top: -4px
-      font-size: 1.2rem
+      font-size: 1.728rem * $font-scale
       font-weight: bold
     img, video
         max-width: 100%
@@ -46,7 +48,7 @@ article
             margin-top: 0
     blockquote
         background: inherit;
-        color: #ccffb6
+        color: #475569
         border-left: 0px solid #ccc;
         margin: 1rem 10px;
         padding: 0.5em 10px;
@@ -54,7 +56,7 @@ article
         p
           margin: 0
         &:before
-            color: #ccffb6;
+            color: #475569;
             content: "\201C";
             font-size: 2em;
             line-height: 0.1em;
@@ -62,7 +64,7 @@ article
             vertical-align: -0.4em
         footer
             color: #666
-            font-size: 11px
+            font-size: 11px * $font-scale
             margin: line-height 0
             a
               color: #666
@@ -94,7 +96,7 @@ article
 
 .posttitle
     text-transform: none
-    font-size: 1.5em
+    font-size: 2.16em
     line-height: 1.25
 
 

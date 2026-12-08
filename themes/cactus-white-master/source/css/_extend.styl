@@ -1,10 +1,14 @@
 $base-style
+    h1, .h1, h2, .h2, h3, h4, h5, h6
+        font-family: "SimSun", "宋体", "Songti SC", serif
+        font-weight: 700
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2)
+
     h1,
     .h1
         letter-spacing: 0.01em
-        font-size: 1.5em
+        font-size: 2.16em
         font-style: normal
-        font-weight: 700
         color: $color-accent
         margin-top: 3rem
         margin-bottom: 1rem
@@ -13,23 +17,20 @@ $base-style
     h2,
     .h2
         position: relative
-        font-size: 1rem
-        font-weight: bold
+        font-size: 1.44rem * $font-scale
         text-transform: none
         letter-spacing: normal
         margin-top: 2rem
         margin-bottom: 0.5rem
-        color: $color-lightest
+        color: $color-accent
         display: block
     h3
-        font-size: 0.9rem
-        font-weight: bold
-        color: $color-lightest
+        font-size: 1.296rem * $font-scale
+        color: $color-accent
     h4,
     h5,
     h6
-        font-size: 0.9rem
-        font-weight: normal
+        font-size: 1.296rem * $font-scale
         color: $color-light
         border-bottom: 1px dashed $color-light
         display: inline
@@ -71,11 +72,11 @@ $base-style
         font-weight: bold
     table
         width: 100%
-        font-size: $font-size - 2px
+        font-size: ($font-size - 2px) * $font-scale
         border-collapse: collapse
         text-align: left
     th
-        font-size: $font-size - 1px
+        font-size: ($font-size - 1px) * $font-scale
         font-weight: bold
         color: $color-lightest
         border-bottom: 1px dashed #ccc

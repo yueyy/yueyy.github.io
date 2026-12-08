@@ -25,7 +25,7 @@
     text-align: center
     a
       color: $color-accent
-      font-size: 1rem
+      font-size: 1rem * $font-scale
     a:hover
       underline(5px, $color-accent)
     ul
@@ -74,39 +74,6 @@
         padding: 10px
         vertical-align: middle
   
-
-  #toc-footer
-    clear: both
-    text-align: left
-    padding-top: 1rem
-    ol
-      list-style-type: none
-      padding-left: 20px
-      li
-        line-height: 30px
-    a:hover
-      color: $color-link
-    .toc-level-1 > .toc-link
-      display: none
-    .toc-level-2
-      font-size: 0.8rem
-      color: $color-text
-      &:before
-        content: "#"
-        color: $color-accent
-    .toc-level-3
-      font-size: 0.7rem
-      color: #b3b3b3
-      color: #666 
-      line-height: 15px
-    .toc-level-4
-      display: none
-    .toc-level-5
-      display: none
-    .toc-level-6
-      display: none
-    .toc-number
-      display: none
 
 @media screen and (min-width:500px)
   #footer-post-container

@@ -12,6 +12,14 @@
   li:nth-last-child(2):after
     content: " and "
 
+#writing > .h1,
+#projects > .h1
+  font-size: 3.1104em
+
+#writing .post-item > span > a,
+#projects .project-item > a
+  font-size: 1.152em
+
 .post-list
   padding: 0
   .post-item
@@ -20,7 +28,7 @@
     margin-bottom: 1rem
     .meta
       display: block
-      font-size: 14px
+      font-size: $font-size * $font-scale
       color: #666
       min-width: 100px
       margin-right: 16px

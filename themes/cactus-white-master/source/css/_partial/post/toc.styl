@@ -1,0 +1,48 @@
+.post-toc
+  margin-bottom: 2rem
+  max-height: 16rem
+  overflow-y: auto
+  font-size: 0.9em
+  overflow-wrap: anywhere
+
+  #post-toc-title
+    font-weight: bold
+
+  ol
+    list-style: none
+    margin: 0
+    padding-left: 0
+
+  .toc-child
+    padding-left: 0.85em
+
+  a.toc-link
+    display: inline-block
+    margin-top: 0.25em
+    background-image: none
+
+    &:hover
+      color: $color-link
+
+@media (hover: hover)
+  .post-toc
+    scrollbar-width: thin
+    scrollbar-color: transparent transparent
+
+    &:hover
+      scrollbar-color: auto
+
+@media (min-width: 60rem)
+  .post-with-toc
+    width: calc(100% - 17rem)
+    margin-left: unquote('max(14rem, 50% - 29.5rem)')
+
+  .post-toc
+    position: fixed
+    top: 50%
+    left: 0
+    transform: translateY(-50%)
+    width: 12rem
+    padding-inline: 1rem 0.5rem
+    max-height: calc(100vh - 4rem)
+    margin-bottom: 0
